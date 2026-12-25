@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-ink: #14213d;
+  --color-paper: #eef2f7;
+  --color-xml: #b45309;
+  --color-json: #0f766e;
+}
+
+@layer components {
+  .btn { @apply cursor-pointer rounded-md border border-ink/20 bg-white px-3 py-1.5 text-sm font-semibold hover:border-ink disabled:cursor-default disabled:opacity-40; }
+}
