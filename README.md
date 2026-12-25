@@ -67,7 +67,7 @@ During development, Vite forwards requests starting with `/api` to the backend. 
 ## Project structure
 
 ```
-data_format_convertor/
+data_format_converter/
 ├── package.json            # Scripts for both applications
 ├── backend/
 │   ├── package.json
@@ -95,7 +95,7 @@ data_format_convertor/
 
 ### Installation and development
 
-Run these commands from the `format_convertor` folder:
+Run these commands from the `format_converter` folder:
 
 ```bash
 npm run setup   # install all dependencies
